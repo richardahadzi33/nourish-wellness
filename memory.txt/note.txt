@@ -1,0 +1,18 @@
+Future Enhancement:
+Use transparent logo as subtle website watermark.
+
+Goal:
+Improve first impression.
+
+Success Criteria:
+Website visitor immediately sees
+the product and understands the
+value proposition within 3 seconds.
+
+Hero Section Mission
+
+1. Show what Nourish Wellness sells.
+2. Communicate wellness and freshness.
+3. Build trust.
+4. Encourage WhatsApp inquiries.
+5. Accomplish all of the above within 5 seconds.
