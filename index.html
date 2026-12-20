@@ -8,12 +8,15 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Nourish Wellness</title>
+    <meta name="description"
+          content="Discover handcrafted ginger shots and natural wellness drinks from Nourish Wellness. Fresh ingredients, natural goodness, and easy WhatsApp ordering.">
 
+    <title>Nourish Wellness | Fresh Natural Wellness Drinks</title>
+
+    <!-- Website Styles -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- Typography System -->
-
+    <!-- Google Fonts -->
     <link rel="preconnect"
           href="https://fonts.googleapis.com">
 
@@ -21,35 +24,44 @@
           href="https://fonts.gstatic.com"
           crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Caveat:wght@600&family=Open+Sans:wght@400;500;600&display=swap"
-          rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Caveat:wght@600&family=Open+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
 
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Font Awesome Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
 </head>
 
 <body>
 
-    <!-- HEADER -->
+    <!-- =================================
+         HEADER
+    ================================= -->
 
     <header>
 
         <div class="logo-container">
 
             <img
-                src="images/logo.png"
-                alt="Nourish Wellness Logo">
+                src="images/nourishwellness main logo.jpeg"
+                alt="Nourish Wellness Logo"
+                width="70"
+                height="70">
 
             <h1>Nourish Wellness</h1>
 
         </div>
 
-        <nav>
+        <nav aria-label="Main navigation">
 
             <a href="#about">About</a>
 
             <a href="#products">Products</a>
+
+            <a href="#how-to-order">How to Order</a>
 
             <a href="#benefits">Benefits</a>
 
@@ -59,11 +71,16 @@
 
     </header>
 
-    <!-- HERO -->
+
+    <!-- =================================
+         HERO SECTION
+    ================================= -->
 
     <section id="hero">
 
         <div class="hero-content">
+
+            <!-- Hero Text -->
 
             <div class="hero-text">
 
@@ -82,82 +99,101 @@
                 </p>
 
                 <p>
-                    Handcrafted ginger shots and natural wellness drinks
-                    created to help you feel refreshed, energized and nourished.
+                    Handcrafted ginger shots and natural wellness
+                    drinks created to help you feel refreshed,
+                    energized and nourished.
                 </p>
 
                 <div class="hero-benefits">
 
-                    <span>✓ 100% Natural Ingredients</span>
+                    <span>
+                        ✓ 100% Natural Ingredients
+                    </span>
 
-                    <span>✓ Freshly Prepared Daily</span>
+                    <span>
+                        ✓ Freshly Prepared Daily
+                    </span>
 
-                    <span>✓ Wellness Focused</span>
+                    <span>
+                        ✓ Wellness Focused
+                    </span>
 
                 </div>
 
                 <a
-                    href="https://wa.me/233505700809?text=Hello%20Nourish%20Wellness!%20👋%0A%0AI%20visited%20your%20website%20and%20would%20like%20more%20information%20about%20your%20products.%0A%0AThank%20you."
+                    href="https://wa.me/233505700809?text=Hello%20Nourish%20Wellness%21%20%F0%9F%91%8B%0A%0AI%20visited%20your%20website%20and%20would%20like%20more%20information%20about%20your%20products.%0A%0AThank%20you."
                     target="_blank"
-                    class="hero-btn"
-                >
-                    Order on WhatsApp
+                    rel="noopener noreferrer"
+                    class="hero-btn">
+
+                    Place your Order!
+
                 </a>
 
             </div>
 
-            <div class="hero-image">
 
-                <img
-                    src="images/monday-reset.jpg"
-                    alt="Nourish Wellness Wellness Drink">
+            <!-- Hero Ingredient Image -->
 
-            </div>
+<div class="hero-image">
+  <img
+    src="images/nourish-ingredients.png"
+    alt="Fresh ginger, turmeric, lemon, orange, apple, cucumber, mint and honey"
+    fetchpriority="high"
+  >
+</div>
+    </div>
 
-        </div>
 
     </section>
 
-    <!-- ABOUT -->
+
+    <!-- =================================
+         ABOUT SECTION
+    ================================= -->
 
     <section id="about">
 
         <h2>About Nourish Wellness</h2>
 
         <p>
-            Nourish Wellness was created from a belief that healthy living
-            should be simple, enjoyable and accessible.
+            Nourish Wellness was created from a belief that
+            healthy living should be simple, enjoyable and accessible.
 
             We carefully prepare every drink using fresh ingredients,
-            without unnecessary additives, so you can enjoy natural wellness
-            one sip at a time.
+            without unnecessary additives, so you can enjoy natural
+            wellness one sip at a time.
         </p>
 
     </section>
 
-    <!-- PRODUCTS -->
+
+    <!-- =================================
+         PRODUCTS SECTION
+    ================================= -->
 
     <section id="products">
 
         <h2>Wellness Collection</h2>
 
         <p class="section-description">
-
             Discover handcrafted wellness drinks
             designed to support everyday wellbeing,
             vitality and healthy living.
-
         </p>
+
 
         <div class="products-container">
 
-            <!-- Monday Reset -->
+
+            <!-- PRODUCT 1: MONDAY RESET -->
 
             <div class="product-card">
 
                 <img
                     src="images/monday-reset.jpg"
-                    alt="Monday Reset">
+                    alt="Monday Reset ginger wellness shot"
+                    loading="lazy">
 
                 <h3>Monday Reset</h3>
 
@@ -174,11 +210,14 @@
                     Ginger • Lemon • Honey
                 </p>
 
-                <p class="price">₵10</p>
+                <p class="price">
+                    GH₵10
+                </p>
 
                 <a
-                    href="https://wa.me/233505700809?text=Hello%20Nourish%20Wellness!%20👋%0A%0AI%20would%20like%20to%20order%20Monday%20Reset.%0A%0AThank%20you."
+                    href="https://wa.me/233505700809?text=Hello%20Nourish%20Wellness%21%20%F0%9F%91%8B%0A%0AI%20would%20like%20to%20order%20Monday%20Reset.%0A%0AThank%20you."
                     target="_blank"
+                    rel="noopener noreferrer"
                     class="order-btn">
 
                     Order Now
@@ -187,15 +226,18 @@
 
             </div>
 
-            <!-- Glow & Go -->
+
+
+            <!-- PRODUCT 2: GLOW & GO -->
 
             <div class="product-card">
 
                 <img
                     src="images/glow-go.jpg"
-                    alt="Glow And Go">
+                    alt="Glow and Go ginger and turmeric wellness shot"
+                    loading="lazy">
 
-                <h3>Glow & Go</h3>
+                <h3>Glow &amp; Go</h3>
 
                 <p class="tagline">
                     Natural Energy Blend
@@ -210,11 +252,14 @@
                     Ginger • Turmeric • Orange • Honey
                 </p>
 
-                <p class="price">₵10</p>
+                <p class="price">
+                    GH₵10
+                </p>
 
                 <a
-                    href="https://wa.me/233505700809?text=Hello%20Nourish%20Wellness!%20👋%0A%0AI%20would%20like%20to%20order%20Glow%20%26%20Go.%0A%0AThank%20you."
+                    href="https://wa.me/233505700809?text=Hello%20Nourish%20Wellness%21%20%F0%9F%91%8B%0A%0AI%20would%20like%20to%20order%20Glow%20%26%20Go.%0A%0AThank%20you."
                     target="_blank"
+                    rel="noopener noreferrer"
                     class="order-btn">
 
                     Order Now
@@ -223,18 +268,21 @@
 
             </div>
 
-            <!-- Bloat Be Gone -->
+
+
+            <!-- PRODUCT 3: BLOAT BE GONE -->
 
             <div class="product-card">
 
                 <img
                     src="images/bloat-be-gone.jpg"
-                    alt="Bloat Be Gone">
+                    alt="Bloat Be Gone natural wellness shot"
+                    loading="lazy">
 
                 <h3>Bloat Be Gone</h3>
 
                 <p class="tagline">
-                    Refresh & Rebalance
+                    Refresh &amp; Rebalance
                 </p>
 
                 <p class="ingredients">
@@ -246,11 +294,14 @@
                     Ginger • Apple • Cucumber • Mint • Lime
                 </p>
 
-                <p class="price">₵10</p>
+                <p class="price">
+                    GH₵10
+                </p>
 
                 <a
-                    href="https://wa.me/233505700809?text=Hello%20Nourish%20Wellness!%20👋%0A%0AI%20would%20like%20to%20order%20Bloat%20Be%20Gone.%0A%0AThank%20you."
+                    href="https://wa.me/233505700809?text=Hello%20Nourish%20Wellness%21%20%F0%9F%91%8B%0A%0AI%20would%20like%20to%20order%20Bloat%20Be%20Gone.%0A%0AThank%20you."
                     target="_blank"
+                    rel="noopener noreferrer"
                     class="order-btn">
 
                     Order Now
@@ -263,11 +314,83 @@
 
     </section>
 
-    <!-- BENEFITS -->
+
+
+    <!-- =================================
+         HOW TO ORDER SECTION
+    ================================= -->
+
+    <section id="how-to-order">
+
+        <h2>How to Order</h2>
+
+        <div class="ordering-steps">
+
+
+            <!-- STEP ONE -->
+
+            <div class="order-step">
+
+                <h3>
+                    1. Choose Your Drink
+                </h3>
+
+                <p>
+                    Explore our wellness collection
+                    and select your preferred products.
+                </p>
+
+            </div>
+
+
+            <!-- STEP TWO -->
+
+            <div class="order-step">
+
+                <h3>
+                    2. Contact Us on WhatsApp
+                </h3>
+
+                <p>
+                    Send us a message with your preferred
+                    products and quantities.
+                </p>
+
+            </div>
+
+
+            <!-- STEP THREE -->
+
+            <div class="order-step">
+
+                <h3>
+                    3. Confirm Your Order
+                </h3>
+
+                <p>
+                    Confirm product availability,
+                    delivery arrangements and any
+                    applicable delivery charges
+                    before finalizing your order.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================
+         BENEFITS SECTION
+    ================================= -->
 
     <section id="benefits">
 
-        <h2>Why Choose Nourish Wellness?</h2>
+        <h2>
+            Why Choose Nourish Wellness?
+        </h2>
 
         <div class="benefits-container">
 
@@ -291,7 +414,11 @@
 
     </section>
 
-    <!-- TESTIMONIALS -->
+
+
+    <!-- =================================
+         TESTIMONIALS SECTION
+    ================================= -->
 
     <section id="testimonials">
 
@@ -300,52 +427,83 @@
         <div class="testimonial">
 
             <p>
-                Our customers are discovering the power of natural wellness
-                one drink at a time. Real testimonials coming soon.
+                Our customers are discovering the power of
+                natural wellness one drink at a time.
+                Real testimonials coming soon.
             </p>
 
         </div>
 
     </section>
 
-    <!-- CONTACT -->
+
+
+    <!-- =================================
+         CONTACT SECTION
+    ================================= -->
 
     <section id="contact">
 
         <h2>Let's Connect</h2>
 
         <p class="contact-text">
-
-            Have questions about our wellness drinks or
-            ready to place an order?
+            Have questions about our wellness drinks
+            or ready to place an order?
 
             We're always happy to help.
-
         </p>
+
 
         <div class="social-links">
 
-            <a href="tel:+233505700809">
-                <i class="fa-solid fa-phone"></i>
-            </a>
+
+            <!-- Phone -->
 
             <a
-                href="https://wa.me/233505700809?text=Hello%20Nourish%20Wellness!%20👋%0A%0AI%20visited%20your%20website%20and%20would%20like%20more%20information%20about%20your%20products.%0A%0AThank%20you."
-                target="_blank">
+                href="tel:+233505700809"
+                aria-label="Call Nourish Wellness">
 
-                <i class="fa-brands fa-whatsapp"></i>
+                <i
+                    class="fa-solid fa-phone"
+                    aria-hidden="true">
+                </i>
 
             </a>
+
+
+            <!-- WhatsApp -->
+
+            <a
+                href="https://wa.me/233505700809?text=Hello%20Nourish%20Wellness%21%20%F0%9F%91%8B%0A%0AI%20visited%20your%20website%20and%20would%20like%20more%20information%20about%20your%20products.%0A%0AThank%20you."
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Message Nourish Wellness on WhatsApp">
+
+                <i
+                    class="fa-brands fa-whatsapp"
+                    aria-hidden="true">
+                </i>
+
+            </a>
+
+
+            <!-- Instagram -->
 
             <a
                 href="https://www.instagram.com/nourish.wellness_/"
-                target="_blank">
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Nourish Wellness on Instagram">
 
-                <i class="fa-brands fa-instagram"></i>
+                <i
+                    class="fa-brands fa-instagram"
+                    aria-hidden="true">
+                </i>
 
             </a>
 
         </div>
+
 
         <p class="contact-number">
             050 570 0809
@@ -357,12 +515,16 @@
 
     </section>
 
-    <!-- FOOTER -->
+
+
+    <!-- =================================
+         FOOTER
+    ================================= -->
 
     <footer>
 
         <p>
-            © 2026 Nourish Wellness
+            &copy; 2026 Nourish Wellness
         </p>
 
         <p>
